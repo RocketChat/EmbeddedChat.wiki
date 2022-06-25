@@ -19,9 +19,20 @@ If you need the wiki definition, _EmbeddedChat is a full-stack React component n
 </p>
 
 ## What is EmbeddedChat for?
+EmbeddedChat is an in-app chat solution for every application that is looking forward to integrating a robust and powerful chat functionality.
 
 ## What problem does EmbeddedChat solve?
+EmbeddedChat will be a simple and effective solution for anyone who is planning to have a chat solution in their application. With this, they can get started right away. For instance, if someone plans to make a chat solution for their application, it is more likely that it will take years to build a robust chat app (keeping in mind that it must be real-time, handle efficient database requests and provide a sturdy server which can scale). This ensures organizations use their valuable time building their product and leave RocketChat with the stress to provide them with a powerful chatting solution.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73601258/175777143-22782e49-eac5-48c0-8c6b-59f8581a7f95.png" />
+</p>
+<p align="center">
+  Fig.2. EmbeddedChat Usecases [Be it Games, Conferences, Education, Admin Chat, or Shops - EmbeddedChat's got your back!]
+</p>
 
 ## What design principles underlie EmbeddedChat?
 
 ## Goals of EmbeddedChat?
+For now (and this is subject to change as per user requirements),
+- We plan to publish a **react component** that can be used in any web application with a RocketChat instance. We tend to keep it dead simple for the developers who are planning to use it without compromising on providing vast functionalities that are delivered by RocketChat.
+- We plan to provide an **API wrapper for Rocket.Chat** which can be used in any frontend framework and with any design system or CSS. We will be handling all the heavy stuff and will provide you with an abstracted wrapper module to interact with.
