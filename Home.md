@@ -4,8 +4,7 @@
 1. [What is EmbeddedChat?](https://github.com/RocketChat/EmbeddedChat/wiki#what-is-embeddedchat)
 2. [What is EmbeddedChat for?](https://github.com/RocketChat/EmbeddedChat/wiki#what-is-embeddedchat-for)
 3. [What problem does EmbeddedChat solve?](https://github.com/RocketChat/EmbeddedChat/wiki#what-problem-does-embeddedchat-solve)
-4. [What design principles underlie EmbeddedChat?](https://github.com/RocketChat/EmbeddedChat/wiki#what-design-principles-underlie-embeddedchat)
-5. [Goals of EmbeddedChat?](https://github.com/RocketChat/EmbeddedChat/wiki#goals-of-embeddedchat)
+4. [Goals of EmbeddedChat?](https://github.com/RocketChat/EmbeddedChat/wiki#goals-of-embeddedchat)
 
 ## What is EmbeddedChat?
 Think like EmbeddedChat as a mini-version of Rocket.Chat packed in an npm module, as simple as that!
@@ -29,8 +28,6 @@ EmbeddedChat will be a simple and effective solution for anyone who is planning 
 <p align="center">
   Fig.2. EmbeddedChat Usecases [Be it Games, Conferences, Education, Admin Chat, or Shops - EmbeddedChat's got your back!]
 </p>
-
-## What design principles underlie EmbeddedChat?
 
 ## Goals of EmbeddedChat?
 For now (and this is subject to change as per user requirements),
