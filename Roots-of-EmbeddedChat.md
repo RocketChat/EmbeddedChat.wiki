@@ -1,4 +1,4 @@
-# GSoC journey!
+# EmbeddedChat as a whole
 
 ***
 
@@ -6,10 +6,6 @@ I've documented my entire journey (ups and downs, highs and lows) within my blog
 - [[PART-I] GSoC 2022 | Rocket.Chat | EmbeddedChat](https://dev.to/sidmohanty11/part-i-gsoc-2022-rocketchat-embeddedchat-3njh)
 
 Here I want to mention the key design decisions we took through the entire 12 weeks to make this happen!
-
-## EmbeddedChat as a whole
-
-***
 
 EmbeddedChat is just a React component to embed a chat solution into a web app pretty easily and quickly.
 
