@@ -7,7 +7,7 @@ I've documented my entire journey (ups and downs, highs and lows) within my blog
 
 Here I want to mention the key design decisions we took through the entire 12 weeks to make this happen!
 
-EmbeddedChat is just a React component to embed a chat solution into a web app pretty easily and quickly.
+EmbeddedChat is just a React component to embed a chat solution into a web app easily and quickly.
 
 EmbeddedChat as a component,
 ```jsx
