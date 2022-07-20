@@ -5,7 +5,7 @@ This will be the most preferable way to set up authentication in the RocketChat 
 
 This process will need us to set up a [Google OAuth App in Google’s developer console](https://docs.rocket.chat/guides/administration/admin-panel/settings/oauth/google-oauth-setup). For setting up Google SSO in the RocketChat component, we need to get the CLIENT_ID as props from the RocketChat component user and everything else will be handled in the EmbeddedChat component itself.
 
-### How you may ask?
+> How you may ask?
 
 When we click on “Login with Google” in EmbeddedChat we will receive the idToken and accessToken from google which we can use to authenticate the user using RocketChat’s [Login with Google endpoint](https://developer.rocket.chat/reference/api/rest-api/endpoints/other-important-endpoints/authentication-endpoints/google), as we require only those two parameters. And we will be getting a user response back from the RocketChat server from which `rc_token` and `rc_uid` can be extracted and we are good to go in making API calls and requests.
 
